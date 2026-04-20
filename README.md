@@ -6,7 +6,7 @@ This project audits a DistilBERT-based toxicity classifier trained on the
 
 ---
 
-## 📋 Deliverables
+##  Deliverables
 
 | File | Description |
 |------|-------------|
@@ -20,7 +20,7 @@ This project audits a DistilBERT-based toxicity classifier trained on the
 
 ---
 
-## 🚀 Setup on Google Colab (Recommended)
+##  Setup on Google Colab (Recommended)
 
 ### Step 1 — Upload the dataset
 Upload `train.csv` (Jigsaw dataset) to your **Google Drive** under:
@@ -48,7 +48,7 @@ if you change the location.
 
 ---
 
-## ⚙️ Configuration Variables
+##  Configuration Variables
 Each notebook has a `CONFIG` cell at the top. Key variables:
 
 | Variable | Default | Description |
@@ -63,7 +63,7 @@ Each notebook has a `CONFIG` cell at the top. Key variables:
 
 ---
 
-## 🕐 Expected Runtimes (Colab T4 GPU)
+##  Expected Runtimes (Colab T4 GPU)
 
 | Notebook | Estimated Time |
 |----------|----------------|
@@ -76,7 +76,7 @@ Each notebook has a `CONFIG` cell at the top. Key variables:
 
 ---
 
-## 📊 Part Summaries
+##  Part Summaries
 
 ### Part 1 — Baseline Classifier
 - Fine-tunes `distilbert-base-uncased` for binary toxicity classification
@@ -108,7 +108,7 @@ Three-layer production system:
 
 ---
 
-## 📦 Standalone Pipeline Usage
+##  Standalone Pipeline Usage
 ```python
 from pipeline import ModerationPipeline
 
