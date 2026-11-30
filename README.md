@@ -1,5 +1,20 @@
 # Content Moderation AI: Bias, Adversarial Robustness & Safety Audit
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logoColor=white&logo=python)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logoColor=white&logo=pytorch)](https://pytorch.org/)
+[![Hugging Face Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat&logoColor=black&logo=huggingface)](https://huggingface.co/docs/transformers)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logoColor=white&logo=scikitlearn)](https://scikit-learn.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logoColor=white&logo=jupyter)](https://jupyter.org/)
+
+[![Fairlearn](https://img.shields.io/badge/Fairlearn-0078D4?style=flat&logoColor=white)](https://fairlearn.org/)
+[![AIF360](https://img.shields.io/badge/AIF360-052FAD?style=flat&logoColor=white)](https://aif360.res.ibm.com/)
+[![imbalanced--learn](https://img.shields.io/badge/imbalanced--learn-306998?style=flat&logoColor=white)](https://imbalanced-learn.org/)
+
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logoColor=white&logo=pandas)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logoColor=white&logo=numpy)](https://numpy.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white)](https://matplotlib.org/)
+[![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat&logoColor=white)](https://seaborn.pydata.org/)
+
 An end-to-end audit of a DistilBERT-based toxicity classifier trained on the [Jigsaw Unintended Bias in Toxicity Classification](https://www.kaggle.com/c/jigsaw-unintended-bias-in-toxicity-classification) dataset — covering baseline performance, demographic bias, adversarial robustness, bias mitigation, and a production-style three-layer moderation guardrail.
 
 ## Table of Contents
